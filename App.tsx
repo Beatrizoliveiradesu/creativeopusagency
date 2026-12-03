@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { Globe, Megaphone, Clapperboard, Instagram, Mail, Phone, MessageCircle, ArrowRight, Check, Star, Camera, Video, Monitor, Palette, Clock, ChevronDown, Sparkles, MapPin, Send } from 'lucide-react';
 import imgImobiliario from './assets/3ab02893429e7e71-image_20261202_175710.webp';
 import imgComercial from './assets/9079215ba7d37931-image_20261202_175709_1.webp';
