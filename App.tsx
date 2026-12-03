@@ -4,7 +4,7 @@ import imgCampanha from './assets/f0ecd2a3fe170c4f-image_20261202_175713.webp';
 import imgCosmeticos from './assets/38b7c2022cdd1e6f-image_20261202_175709.webp';
 import imgGastronomia from './assets/5094e2863dd126fa-image_20261202_175709_2.webp';
 import logoImg from './assets/2c6343616ce2dbe3-logo_creative_opus_transparente.png';
-import imgGastronomia from 'container:///mnt/data/src/assets/5094e2863dd126fa-image_20261202_175709_2.webp';
+import imgGastronomia from './assets/5094e2063dd126fa-image_20261202_175709_2.webp';
 import logoImg from 'container:///mnt/data/src/assets/2c6343616ce2dbe3-logo_creative_opus_transparente.png';
 
 type Category = 'Todos' | 'Sites' | 'Vídeos' | 'Conteúdo';
