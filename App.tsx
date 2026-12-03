@@ -1,7 +1,7 @@
 import imgImobiliario from './assets/3ab02893429e7e71-image_20261202_175710.webp';
 import imgComercial from './assets/9079215ba7d37931-image_20261202_175709_1.webp';
 import imgCampanha from './assets/f0ecd2a3fe170c4f-image_20261202_175713.webp';
-import imgCosmeticos from './assets/38b7c2022cdd1e6f-image_20261202_175709.webp';
+import imgCosmeticos from './assets/38b7c2022cd874c8-image_20261202_175709.webp';
 import imgGastronomia from './assets/5094e2863dd126fa-image_20261202_175709_2.webp';
 import logoImg from './assets/2c6343616ce2dbe3-logo_creative_opus_transparente.png';
 
